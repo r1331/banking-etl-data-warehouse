@@ -1,0 +1,7 @@
+txn_id,txn_date,customer_id,full_name,city,kyc_tier,account_id,account_type,txn_type,channel,merchant_category,amount
+TXN-1001,2026-12-01,CUST-01,Aarav Mehta,Mumbai,Premium,ACC-501,Savings,Credit,NEFT,Salary,85000.0
+TXN-1002,2026-12-01,CUST-01,Aarav Mehta,Mumbai,Premium,ACC-501,Savings,Debit,UPI,Groceries,2450.5
+TXN-1003,2026-12-01,CUST-02,Sneha Iyer,Bengaluru,Standard,ACC-502,Salary,Debit,Card,Electronics,54999.0
+TXN-1004,2026-12-01,CUST-03,Vikram Rao,Pune,Basic,ACC-503,Current,Credit,IMPS,,15000.0
+TXN-1002,2026-12-01,CUST-01,Aarav Mehta,Mumbai,Premium,ACC-501,Savings,Debit,UPI,Groceries,2450.5
+TXN-1005,2026-12-01,CUST-02,Sneha Iyer,Bengaluru,Standard,ACC-502,Salary,Debit,ATM,Cash Withdrawal,-500.0

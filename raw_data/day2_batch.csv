@@ -1,0 +1,4 @@
+txn_id,txn_date,customer_id,full_name,city,kyc_tier,account_id,account_type,txn_type,channel,merchant_category,amount
+TXN-1006,2026-12-02,CUST-01,Aarav Mehta,Hyderabad,Premium,ACC-501,Savings,Debit,UPI,Travel,6200.0
+TXN-1007,2026-12-02,CUST-02,Sneha Iyer,Bengaluru,Premium,ACC-502,Salary,Credit,NEFT,Bonus,60000.0
+TXN-1008,2026-12-02,CUST-04,Neha Kapoor,Delhi,Standard,ACC-504,Savings,Debit,Card,Dining,1850.0
