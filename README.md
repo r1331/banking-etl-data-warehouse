@@ -30,7 +30,6 @@ The pipeline ingests raw daily banking transaction batches, enforces data qualit
 banking-etl-data-warehouse/
 ├── assets/
 │   ├── erd_star_schema.png
-│   └── etl_audit_and_scd2_proof.png
 ├── raw_data/
 │   ├── day1_batch.csv
 │   └── day2_batch.csv
